@@ -1,4 +1,3 @@
-si, otro puto año mas haciendo la hackathon de los cojones
 # EURI-CHALLENGE: Monitor de Rehabilitación Biomédica
 **Hackathon Anual - EESTEC LC Madrid & Eurielec (ETSIT, UPM)**
 
